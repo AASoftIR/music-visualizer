@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+env/
+venv/
+.env
+
+# Test files
+test_*.py
+test_*.avi
+test_*.wav
+test_*.mp4
+t.py
+
+# Output files
+*.avi
+*.mp4
+*.wav
+*.mp3
+
+# IDE
+.vscode/
+.idea/
+*.swp
